@@ -5,6 +5,7 @@
   <Folder Name="/Creational/">
     <Project Path="E:/Design-Pattern/DesignPattern/Factory-Design-Pattern/Factory-Design-Pattern.csproj" />
     <Project Path="E:/Design-Pattern/DesignPattern/Singleton-Design-Pattern/Singleton-Design-Pattern.csproj" />
+    <Project Path="Prototype-Design-Pattern/Prototype-Design-Pattern.csproj" Id="7396353d-c676-4475-9f9c-304a3752f42f" />
   </Folder>
   <Folder Name="/Structural/">
     <Project Path="Decorator-Design-Pattern/Decorator-Design-Pattern.csproj" Id="28cf920f-1f47-4737-b733-bdc16c82efdd" />
