@@ -8,6 +8,7 @@
     <Project Path="Prototype-Design-Pattern/Prototype-Design-Pattern.csproj" Id="7396353d-c676-4475-9f9c-304a3752f42f" />
   </Folder>
   <Folder Name="/Structural/">
+    <Project Path="Adapter-Design-Pattern/Adapter-Design-Pattern.csproj" Id="fac7bd91-dcf7-4eb1-a967-a7f83098b3ea" />
     <Project Path="Decorator-Design-Pattern/Decorator-Design-Pattern.csproj" Id="28cf920f-1f47-4737-b733-bdc16c82efdd" />
   </Folder>
 </Solution>
