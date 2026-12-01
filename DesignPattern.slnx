@@ -11,5 +11,6 @@
   <Folder Name="/Structural/">
     <Project Path="Adapter-Design-Pattern/Adapter-Design-Pattern.csproj" Id="fac7bd91-dcf7-4eb1-a967-a7f83098b3ea" />
     <Project Path="Decorator-Design-Pattern/Decorator-Design-Pattern.csproj" Id="28cf920f-1f47-4737-b733-bdc16c82efdd" />
+    <Project Path="Facade-Design-Pattern/Facade-Design-Pattern.csproj" Id="e44aca05-fda4-4942-805a-4f23d11eaf45" />
   </Folder>
 </Solution>

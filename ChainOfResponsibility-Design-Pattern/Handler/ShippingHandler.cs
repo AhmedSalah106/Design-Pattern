@@ -13,7 +13,8 @@ namespace ChainOfResponsibility_Design_Pattern.Handler
                 Console.WriteLine("Shipping processing failed.");
                 return false;
             }
-            return _next == null || _next.Handle(order);    
+            return _next == null || _next.Handle(order);
+
         }
         private bool ProcessShipping(Order order)
         {
