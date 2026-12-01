@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Behavioral/">
+    <Project Path="ChainOfResponsibility-Design-Pattern/ChainOfResponsibility-Design-Pattern.csproj" Id="f24bcfc6-5534-4609-a18a-775f647feb14" />
     <Project Path="Strategy-Design-Pattern/Strategy-Design-Pattern.csproj" Id="ccce287b-c9e1-485f-b558-d2efaea341ce" />
   </Folder>
   <Folder Name="/Creational/">
